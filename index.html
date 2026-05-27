@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<title>Date Planner 💖</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<!-- EMAILJS -->
+<script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+
+<!-- HTML2CANVAS -->
+<script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+
+<script>
+  (function(){
+    emailjs.init("YOUR_PUBLIC_KEY");
+  })();
+</script>
+
+</head>
+
+<body>
+
+<audio id="bgMusic" loop preload="auto">
+    <source src="./StillLife.mp3" type="audio/mpeg">
+</audio>
+
+<button class="music-btn" onclick="toggleMusic()">🔊 Music</button>
+
+<div id="hearts"></div>
+
+<!-- LOGIN -->
+<div class="container" id="loginPage">
+    <h1>Private Access 💖</h1>
+
+    <input id="name" placeholder="Enter full name">
+    <input id="birthday" placeholder="Enter birthday (e.g., 070801)">
+
+    <!-- ENTER BUTTON (KEEP ORIGINAL STYLE) -->
+    <button class="yes-btn" onclick="login()">Enter</button>
+</div>
+
+<!-- ASK -->
+<div class="container hidden" id="askPage">
+    <h1>Hi Karla 💕</h1>
+
+    <p>Would you go on a date with me?</p>
+
+    <div style="position:relative;height:120px;">
+        <button class="yes-btn" onclick="showFood()">YES 💖</button>
+        <button class="no-btn" id="noBtn">NO 😭</button>
+    </div>
+</div>
+
+<!-- FOOD -->
+<div class="container hidden" id="foodPage">
+    <h1>Choose Food 🥺</h1>
+
+    <button class="option-btn" onclick="selectFood('Marugame 🍜')">Marugame 🍜</button>
+    <button class="option-btn" onclick="selectFood('JH Garden 🌿')">JH Garden 🌿</button>
+    <button class="option-btn" onclick="selectFood('Black Plate 🍽️')">Black Plate 🍽️</button>
+    <button class="option-btn" onclick="selectFood('Sushi Kitchen 🍣')">Sushi Kitchen 🍣</button>
+    <button class="option-btn" onclick="selectFood('24 Chicken 🍗')">24 Chicken 🍗</button>
+    <button class="option-btn" onclick="selectFood('Pacific Palate 🥂')">Pacific Palate 🥂</button>
+</div>
+
+<!-- CALENDAR -->
+<div class="container hidden" id="calendarPage">
+
+    <h1>Pick Date 📅</h1>
+
+    <div class="ios-card">
+        <label>Select Date</label>
+        <input type="date" id="dateInput">
+
+        <label>Select Time</label>
+        <input type="time" id="timeInput">
+    </div>
+
+    <button class="yes-btn" onclick="confirmDate()">Confirm 💖</button>
+</div>
+
+<!-- TICKET -->
+<div class="container hidden" id="ticketPage">
+
+    <div id="ticket">
+        <h2>💖 DATE CONFIRMATION 💖</h2>
+
+        <p id="ticketFood"></p>
+        <p id="ticketDate"></p>
+        <p id="ticketTime"></p>
+
+        <p>Status: <b>CONFIRMED 💕</b></p>
+    </div>
+
+    <!-- DOWNLOAD BUTTON (SEPARATE STYLE) -->
+    <button class="download-btn" onclick="downloadReceipt()">
+        📥 Download Image as Receipt
+    </button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

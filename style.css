@@ -1,0 +1,149 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    overflow:hidden;
+    background:linear-gradient(135deg,#ff8fb1,#ffb3c6,#ffc2d1);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+}
+
+/* HEARTS */
+.heart{
+    position:absolute;
+    bottom:-50px;
+    color:rgba(255,255,255,0.85);
+    animation:floatUp linear infinite;
+    pointer-events:none;
+}
+
+@keyframes floatUp{
+    0%{transform:translateY(0);opacity:0;}
+    10%{opacity:1;}
+    100%{transform:translateY(-120vh);opacity:0;}
+}
+
+/* CONTAINER */
+.container{
+    width:90%;
+    max-width:500px;
+    background:rgba(255,255,255,0.12);
+    backdrop-filter:blur(12px);
+    border-radius:25px;
+    padding:40px;
+    text-align:center;
+}
+
+/* INPUT */
+input{
+    width:100%;
+    padding:14px;
+    margin:10px 0;
+    border:none;
+    border-radius:12px;
+    outline:none;
+}
+
+/* BUTTON BASE */
+button{
+    padding:14px 20px;
+    border:none;
+    border-radius:12px;
+    cursor:pointer;
+    margin:10px;
+}
+
+/* ENTER BUTTON (KEEP THIS STYLE) */
+.yes-btn{
+    width:40%;
+    background:#ff4d6d;
+    color:white;
+    font-weight:600;
+}
+
+/* OPTION BUTTONS */
+.option-btn{
+    width:100%;
+    background:white;
+    color:#ff4d6d;
+    font-weight:600;
+}
+
+/* DOWNLOAD BUTTON (NEW SEPARATE STYLE) */
+.download-btn{
+    width:100%;
+    background:linear-gradient(135deg,#ff4d6d,#ff85a2);
+    color:white;
+    font-weight:700;
+    padding:16px;
+    border-radius:16px;
+    box-shadow:0 6px 15px rgba(0,0,0,0.2);
+    transition:0.3s;
+}
+
+.download-btn:hover{
+    transform:scale(1.03);
+}
+
+/* HIDDEN */
+.hidden{
+    display:none;
+}
+
+/* NO BUTTON */
+.no-btn{
+    position:absolute;
+    background:white;
+    color:#ff4d6d;
+}
+
+/* MUSIC BUTTON */
+.music-btn{
+    position:absolute;
+    top:20px;
+    right:20px;
+    background:white;
+    color:#ff4d6d;
+    font-weight:600;
+}
+
+/* TICKET */
+#ticket{
+    background:white;
+    color:black;
+    padding:20px;
+    border-radius:15px;
+    margin-top:20px;
+    text-align:left;
+}
+
+/* IOS DATE STYLE */
+.ios-card{
+    background: rgba(255,255,255,0.2);
+    padding: 20px;
+    border-radius: 20px;
+    backdrop-filter: blur(15px);
+    margin-top: 10px;
+    text-align: left;
+}
+
+.ios-card label{
+    font-size: 14px;
+    display:block;
+    margin-top:10px;
+}
+
+.ios-card input{
+    width:100%;
+    padding:12px;
+    border-radius:12px;
+    border:none;
+    margin-top:5px;
+}
